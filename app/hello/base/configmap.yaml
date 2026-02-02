@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: hello-config
+  namespace: hello
+data:
+  WELCOME_MESSAGE: "Hei Batman, dette kommer fra configmap!;)"
